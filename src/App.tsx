@@ -23,7 +23,7 @@ function WebsiteContent() {
           <p className="tagline">Smoky &amp; Juicy</p>
           <a className="button button-brown" href="#menu">Order Now</a>
         </div>
-        <AssetImage className="hero-photo" label="Grilled chicken" src="/images/hero-chicken.jpg" />
+        <AssetImage className="hero-photo" label="Grilled chicken" src="/images/chicken_imgno.jfif" />
       </section>
 
       <section className="menu-section" id="menu">
