@@ -48,15 +48,8 @@ function WebsiteContent() {
         </div>
       </section>
 
-      <section className="content-panel about-panel" id="about">
-        <h2>Welcome to Desi Chicken Point</h2>
-        <div className="about-copy">
-          <p>Hum aapke liye laate hain asli desi swad wala chicken, jo tayar hota hai fresh ingredients aur traditional masalon ke saath.</p>
-          <p>Hamari khaasiyat hai smoky bhatti style cooking, jo har bite ko banati hai juicy aur tasty.</p>
-          <p>Hum hygiene aur quality ka poora dhyan rakhte hain, taki aapko mile best taste aur safe food.</p>
-          <p>Fast delivery ke saath hum aapke ghar tak garma-garam chicken pahuchate hain.</p>
-          <p>Aapka trust aur satisfaction hamari sabse badi priority hai.</p>
-        </div>
+      <section className="content-panel about-panel about-reference" id="about">
+        <img className="about-reference-image" src="/images/af0a7d88-d939-445d-a9ed-e25c3572172a.png" alt="Desi Chicken Point smoky bhatti-style chicken introduction" />
       </section>
 
       <section className="content-panel contact-panel" id="contact">

@@ -161,3 +161,36 @@ html,body,#root{max-width:100%;overflow-x:clip}
 /* Keep the forest layer above the solid body background and below app content. */
 body::before{z-index:0}
 #root{position:relative;z-index:1}
+
+/* Existing #about section only */
+.about-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,46px);min-height:0;padding:clamp(22px,4vw,44px);border:1px solid rgba(188,123,43,.85);border-radius:16px;background:linear-gradient(110deg,rgba(43,25,15,.97),rgba(48,29,17,.94));box-shadow:0 10px 30px rgba(0,0,0,.38)}
+.about-panel-copy{min-width:0}
+.about-panel .about-eyebrow{display:flex;align-items:center;gap:11px;margin:0 0 17px;color:#f3ad32;font-size:clamp(12px,1.4vw,17px);font-weight:700;letter-spacing:.045em;line-height:1.4}
+.about-panel .about-eyebrow span{font-size:26px;line-height:1}
+.about-panel .about-panel-copy h2{margin:0 0 15px;color:#f8e8c7;font:700 clamp(30px,4vw,49px)/1.08 Cinzel,Georgia,serif;text-align:left;text-transform:none;overflow-wrap:anywhere}
+.about-panel .about-subheading{margin:0 0 14px;color:#f2ad31;font-size:clamp(17px,2vw,23px);font-weight:700;line-height:1.4}
+.about-panel .about-description{margin:0;color:#f3e5cb;font-size:clamp(14px,1.35vw,17px);line-height:1.65;overflow-wrap:anywhere}
+.about-panel .about-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:25px 0 0;padding:16px 0 0;border-top:1px solid rgba(204,143,62,.58);list-style:none}
+.about-panel .about-highlights li{display:flex;align-items:center;gap:8px;min-width:0;padding:0 10px;color:#f5e9d2;font-size:clamp(11px,1.1vw,14px);line-height:1.4}
+.about-panel .about-highlights li:first-child{padding-left:0}
+.about-panel .about-highlights li+li{border-left:1px solid rgba(204,143,62,.58)}
+.about-panel .about-highlights svg{width:34px;height:34px;flex:0 0 34px;fill:none;stroke:#f2ad31;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.about-panel-photo{display:grid;place-items:center;min-width:0;min-height:260px;overflow:hidden;border:1px solid rgba(204,143,62,.38);border-radius:12px;background:rgba(28,17,11,.45)}
+.about-panel-photo img{display:block;width:100%;height:auto;max-height:470px;object-fit:contain;object-position:center}
+.about-panel-photo.is-missing{padding:22px;border-style:dashed;color:#ead7b4;text-align:center;font-size:13px;line-height:1.6;overflow-wrap:anywhere}
+.about-panel-photo code{color:#ffc44f}
+@media(max-width:700px){
+  .about-panel{grid-template-columns:minmax(0,1fr);gap:21px;padding:20px}
+  .about-panel .about-eyebrow{margin-bottom:12px}
+  .about-panel .about-panel-copy h2{font-size:clamp(30px,8vw,42px)}
+  .about-panel .about-subheading{font-size:18px}
+  .about-panel .about-description{font-size:15px}
+  .about-panel .about-highlights{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:18px;padding-top:12px}
+  .about-panel .about-highlights li,.about-panel .about-highlights li:first-child{min-height:42px;padding:6px 0}
+  .about-panel .about-highlights li+li{border-top:1px solid rgba(204,143,62,.35);border-left:0}
+  .about-panel .about-highlights svg{width:30px;height:30px;flex-basis:30px}
+  .about-panel-photo{min-height:0;max-height:none}
+  .about-panel-photo img{width:100%;max-height:430px;object-fit:contain}
+}
+.about-panel.about-reference{display:block;min-height:0;padding:0;overflow:hidden;border:0;border-radius:0;background:transparent;box-shadow:none}
+.about-panel.about-reference .about-reference-image{display:block;width:100%;height:auto;margin:0}
